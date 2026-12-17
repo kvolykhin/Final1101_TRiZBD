@@ -1,0 +1,40 @@
+﻿<Window x:Class="ChudoObuvApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ChudoObuv"
+        Title="«Чудо Обувь» — Авторизация"
+        Icon="Resources/icon.png"
+        mc:Ignorable="d"
+        Height="410" Width="490"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        FontFamily="Calibri" FontSize="15" Background="#FFFFFF">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="70"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#D2F6E7" BorderBrush="#70B2AF" BorderThickness="0,0,0,2" Padding="15,8">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <Image Source="Resources/icon.png" Height="48" Stretch="Uniform" Margin="0,0,12,0"/>
+                <TextBlock Text="«Чудо Обувь» | Авторизация" FontSize="20" FontWeight="Bold" VerticalAlignment="Center"/>
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Row="1" Background="#D2F6E7" Margin="35,25" Padding="25" CornerRadius="6" BorderBrush="#70B2AF" BorderThickness="1">
+            <StackPanel VerticalAlignment="Center">
+                <TextBlock Text="Вход в систему" FontSize="19" FontWeight="Bold" Margin="0,0,0,12"/>
+                <TextBlock Text="Введите логин пользователя:" Margin="0,0,0,6"/>
+                <TextBox x:Name="LoginInputBox" Height="32" Padding="6,4" KeyDown="LoginInputBox_KeyDown"/>
+                <Button Content="Войти" Background="#70B2AF" Foreground="#FFFFFF" FontWeight="Bold"
+                        Padding="12,7" BorderThickness="0" Margin="0,14,0,8" Cursor="Hand" Click="LoginButton_Click"/>
+                <Button Content="Продолжить без авторизации" Background="#FFFFFF" Padding="8,6"
+                        BorderBrush="#70B2AF" BorderThickness="1" Cursor="Hand" Click="GuestButton_Click"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

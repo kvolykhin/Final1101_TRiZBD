@@ -1,0 +1,254 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\cartwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\cartwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\catalogwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\catalogwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\orderdetailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\orderdetailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\orderswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\orderswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\productdetailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\productdetailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\productdetailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\productdetailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\orderswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\orderswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\orderdetailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\orderdetailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\catalogwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\catalogwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\cartwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\cartwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\viewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\viewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\desktop\\\u0438\u043F_\u0442\u0440\u0438\u0437\u0431\u0434_\u0432\u043E\u043B\u044B\u0445\u0438\u043D\\chudoobuv\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D7DCDB2-211D-C333-A3C0-2180362D43CF}|ChudoObuv\\ChudoObuvApp.csproj|solutionrelative:chudoobuv\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderDetailWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\OrderDetailWindow.xaml",
+              "RelativeDocumentMoniker": "ChudoObuv\\OrderDetailWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\OrderDetailWindow.xaml",
+              "RelativeToolTip": "ChudoObuv\\OrderDetailWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T18:48:11.92Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdersWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\OrdersWindow.xaml",
+              "RelativeDocumentMoniker": "ChudoObuv\\OrdersWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\OrdersWindow.xaml",
+              "RelativeToolTip": "ChudoObuv\\OrdersWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T18:47:17.837Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductDetailWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\ProductDetailWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\ProductDetailWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\ProductDetailWindow.xaml.cs",
+              "RelativeToolTip": "ChudoObuv\\ProductDetailWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:46:05.704Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductDetailWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\ProductDetailWindow.xaml",
+              "RelativeDocumentMoniker": "ChudoObuv\\ProductDetailWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\ProductDetailWindow.xaml",
+              "RelativeToolTip": "ChudoObuv\\ProductDetailWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T18:45:36.222Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ChudoObuv\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\MainWindow.xaml",
+              "RelativeToolTip": "ChudoObuv\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T17:17:37.437Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CatalogWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\CatalogWindow.xaml",
+              "RelativeDocumentMoniker": "ChudoObuv\\CatalogWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\CatalogWindow.xaml",
+              "RelativeToolTip": "ChudoObuv\\CatalogWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T18:44:19.279Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\CartWindow.xaml",
+              "RelativeDocumentMoniker": "ChudoObuv\\CartWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\CartWindow.xaml",
+              "RelativeToolTip": "ChudoObuv\\CartWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T18:46:25.094Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderDetailWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\OrderDetailWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\OrderDetailWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\OrderDetailWindow.xaml.cs",
+              "RelativeToolTip": "ChudoObuv\\OrderDetailWindow.xaml.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAIwJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:48:49.198Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrdersWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\OrdersWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\OrdersWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\OrdersWindow.xaml.cs",
+              "RelativeToolTip": "ChudoObuv\\OrdersWindow.xaml.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAgwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:47:52.7Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ChudoObuv\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:26:01.197Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CatalogWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\CatalogWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\CatalogWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\CatalogWindow.xaml.cs",
+              "RelativeToolTip": "ChudoObuv\\CatalogWindow.xaml.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAA4wK4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:45:09.226Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\CartWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\CartWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\CartWindow.xaml.cs",
+              "RelativeToolTip": "ChudoObuv\\CartWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:46:47.65Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\ViewModels.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\ViewModels.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\ViewModels.cs",
+              "RelativeToolTip": "ChudoObuv\\ViewModels.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAA6wHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:43:16.867Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ChudoObuv\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\\u0418\u041F_\u0422\u0420\u0438\u0417\u0411\u0414_\u0412\u043E\u043B\u044B\u0445\u0438\u043D\\ChudoObuv\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ChudoObuv\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:39:16.026Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
